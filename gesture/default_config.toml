@@ -1,0 +1,65 @@
+# Copy this to ~/.config/gesture/config.toml (or pass --config) and edit it.
+#
+# Gestures: fist open_palm point victory three thumbs_up thumbs_down pinch call_me
+#
+# Actions:
+#   keys        keys = ["command", "tab"]     press together; pyautogui key names
+#   click       button = "left"               left, right or middle
+#   scroll      amount = -5                   negative scrolls down
+#   open_app    app = "Safari"                macOS only
+#   say         text = "Hello"                macOS only
+#   run         argv = ["/usr/bin/true"]      runs a program, without a shell
+#   move_cursor                               the cursor follows your index fingertip
+#   none
+#
+# Any action except move_cursor can take repeat_seconds, to fire again while held.
+
+[camera]
+index = 0
+
+[timing]
+hold_seconds = 0.4     # how long to hold a gesture before it fires
+grace_seconds = 0.15   # ignore tracking dropouts shorter than this
+
+[cursor]
+smoothing = 0.35       # 1.0 follows the hand exactly; lower is steadier
+margin = 0.15          # edge of the camera view you need not reach
+
+[spelling]
+hold_seconds = 0.7
+min_confidence = 0.6
+space_after_seconds = 1.2
+
+[gestures.point]
+action = "move_cursor"
+
+[gestures.pinch]
+action = "click"
+
+[gestures.open_palm]
+action = "keys"
+keys = ["space"]
+
+[gestures.thumbs_up]
+action = "keys"
+keys = ["volumeup"]
+repeat_seconds = 0.3
+
+[gestures.thumbs_down]
+action = "keys"
+keys = ["volumedown"]
+repeat_seconds = 0.3
+
+[gestures.victory]
+action = "scroll"
+amount = -5
+repeat_seconds = 0.2
+
+[gestures.three]
+action = "scroll"
+amount = 5
+repeat_seconds = 0.2
+
+[gestures.call_me]
+action = "open_app"
+app = "Safari"

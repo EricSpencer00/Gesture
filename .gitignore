@@ -8,3 +8,6 @@ __pycache__
 *.egg
 .eggs
 /OLD
+/data/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,283 @@
+{
+ "samples": 1610,
+ "signers": 7,
+ "letters": 23,
+ "unseen_signer_accuracy": 0.9559006211180124,
+ "unseen_signer_std": 0.04165968975703759,
+ "same_signers_random_split_accuracy": 0.9987577639751553,
+ "chosen_strengths": {
+  "user_10": 1.0,
+  "user_3": 1.0,
+  "user_4": 1.0,
+  "user_5": 1.0,
+  "user_6": 0.3,
+  "user_7": 0.3,
+  "user_9": 1.0
+ },
+ "by_signer": {
+  "user_10": 0.9652173913043478,
+  "user_3": 0.991304347826087,
+  "user_4": 0.9695652173913043,
+  "user_5": 0.9,
+  "user_6": 1.0,
+  "user_7": 0.9695652173913043,
+  "user_9": 0.8956521739130435
+ },
+ "by_letter": {
+  "A": {
+   "recall": 0.9714285714285714,
+   "precision": 0.9066666666666666,
+   "images": 70
+  },
+  "B": {
+   "recall": 1.0,
+   "precision": 0.9859154929577465,
+   "images": 70
+  },
+  "C": {
+   "recall": 0.8428571428571429,
+   "precision": 0.9076923076923077,
+   "images": 70
+  },
+  "D": {
+   "recall": 0.9714285714285714,
+   "precision": 0.85,
+   "images": 70
+  },
+  "E": {
+   "recall": 0.9857142857142858,
+   "precision": 1.0,
+   "images": 70
+  },
+  "F": {
+   "recall": 1.0,
+   "precision": 1.0,
+   "images": 70
+  },
+  "G": {
+   "recall": 0.8571428571428571,
+   "precision": 0.9836065573770492,
+   "images": 70
+  },
+  "H": {
+   "recall": 0.9428571428571428,
+   "precision": 1.0,
+   "images": 70
+  },
+  "I": {
+   "recall": 1.0,
+   "precision": 1.0,
+   "images": 70
+  },
+  "K": {
+   "recall": 0.9142857142857143,
+   "precision": 1.0,
+   "images": 70
+  },
+  "L": {
+   "recall": 1.0,
+   "precision": 1.0,
+   "images": 70
+  },
+  "M": {
+   "recall": 0.9857142857142858,
+   "precision": 1.0,
+   "images": 70
+  },
+  "N": {
+   "recall": 0.9714285714285714,
+   "precision": 0.9855072463768116,
+   "images": 70
+  },
+  "O": {
+   "recall": 0.9285714285714286,
+   "precision": 0.8333333333333334,
+   "images": 70
+  },
+  "P": {
+   "recall": 1.0,
+   "precision": 1.0,
+   "images": 70
+  },
+  "Q": {
+   "recall": 0.9857142857142858,
+   "precision": 1.0,
+   "images": 70
+  },
+  "R": {
+   "recall": 0.9,
+   "precision": 0.984375,
+   "images": 70
+  },
+  "S": {
+   "recall": 0.9428571428571428,
+   "precision": 0.8918918918918919,
+   "images": 70
+  },
+  "U": {
+   "recall": 0.9857142857142858,
+   "precision": 0.8625,
+   "images": 70
+  },
+  "V": {
+   "recall": 1.0,
+   "precision": 1.0,
+   "images": 70
+  },
+  "W": {
+   "recall": 0.9142857142857143,
+   "precision": 1.0,
+   "images": 70
+  },
+  "X": {
+   "recall": 0.9857142857142858,
+   "precision": 0.8734177215189873,
+   "images": 70
+  },
+  "Y": {
+   "recall": 0.9,
+   "precision": 1.0,
+   "images": 70
+  }
+ },
+ "confusions": [
+  [
+   "C",
+   "O",
+   11
+  ],
+  [
+   "G",
+   "X",
+   10
+  ],
+  [
+   "R",
+   "U",
+   6
+  ],
+  [
+   "K",
+   "D",
+   6
+  ],
+  [
+   "O",
+   "C",
+   5
+  ],
+  [
+   "Y",
+   "D",
+   5
+  ],
+  [
+   "W",
+   "U",
+   5
+  ],
+  [
+   "S",
+   "A",
+   4
+  ],
+  [
+   "H",
+   "S",
+   4
+  ],
+  [
+   "A",
+   "S",
+   2
+  ],
+  [
+   "N",
+   "S",
+   2
+  ],
+  [
+   "D",
+   "O",
+   2
+  ],
+  [
+   "Y",
+   "A",
+   2
+  ],
+  [
+   "E",
+   "A",
+   1
+  ],
+  [
+   "M",
+   "N",
+   1
+  ],
+  [
+   "Q",
+   "C",
+   1
+  ],
+  [
+   "R",
+   "D",
+   1
+  ],
+  [
+   "U",
+   "R",
+   1
+  ],
+  [
+   "W",
+   "B",
+   1
+  ],
+  [
+   "X",
+   "G",
+   1
+  ]
+ ],
+ "thresholds": [
+  {
+   "min_confidence": 0.0,
+   "answered": 1.0,
+   "accuracy": 0.9559006211180124,
+   "unknown_shape_accepted": 1.0
+  },
+  {
+   "min_confidence": 0.5,
+   "answered": 0.9888198757763975,
+   "accuracy": 0.9623115577889447,
+   "unknown_shape_accepted": 0.9857142857142858
+  },
+  {
+   "min_confidence": 0.6,
+   "answered": 0.9664596273291925,
+   "accuracy": 0.9672236503856041,
+   "unknown_shape_accepted": 0.9448979591836735
+  },
+  {
+   "min_confidence": 0.7,
+   "answered": 0.9403726708074535,
+   "accuracy": 0.9735799207397622,
+   "unknown_shape_accepted": 0.926530612244898
+  },
+  {
+   "min_confidence": 0.8,
+   "answered": 0.9074534161490683,
+   "accuracy": 0.9815195071868583,
+   "unknown_shape_accepted": 0.9163265306122449
+  },
+  {
+   "min_confidence": 0.9,
+   "answered": 0.8503105590062112,
+   "accuracy": 0.9861212563915267,
+   "unknown_shape_accepted": 0.8714285714285714
+  }
+ ]
+}
