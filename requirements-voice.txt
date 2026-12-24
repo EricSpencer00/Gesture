@@ -1,0 +1,3 @@
+# Only for `python -m gesture run --voice`. On macOS, first: brew install portaudio
+SpeechRecognition==3.14.1
+PyAudio==0.2.14
